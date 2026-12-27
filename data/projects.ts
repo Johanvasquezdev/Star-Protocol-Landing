@@ -4,8 +4,10 @@ const projectMedia: Record<string, Pick<Project, "logo" | "gallery">> = {
   "MedAgenda": {
     logo: { src: "/images/projects/medagenda-logo.svg", alt: { en: "MedAgenda logo", es: "Logo de MedAgenda" } },
     gallery: [
-      { src: "/images/projects/medagenda-live.jpg", alt: { en: "Live public landing page", es: "Página principal del sistema publicado" } },
-      { src: "/images/projects/medagenda-login.jpg", alt: { en: "Actual login page", es: "Inicio de sesión real" } }
+      { src: "/images/projects/medagenda-patient-demo.jpg", alt: { en: "Patient dashboard · actual local app, demo data", es: "Panel del paciente · sistema local real, datos ficticios" } },
+      { src: "/images/projects/medagenda-directory-demo.jpg", alt: { en: "Doctor directory · demo data", es: "Directorio de médicos · datos ficticios" } },
+      { src: "/images/projects/medagenda-booking-demo.jpg", alt: { en: "Appointment confirmation · local demo", es: "Confirmación de cita · demo local" } },
+      { src: "/images/projects/medagenda-admin-demo.jpg", alt: { en: "Administration dashboard · demo data", es: "Panel de administración · datos ficticios" } }
     ]
   },
   "PyroGravity": {
@@ -18,21 +20,23 @@ const projectMedia: Record<string, Pick<Project, "logo" | "gallery">> = {
   "Artemis Banking Pro": {
     logo: { src: "/images/projects/artemis-logo.svg", alt: { en: "Artemis Banking Pro mark", es: "Marca de Artemis Banking Pro" } },
     gallery: [
-      { src: "/images/projects/artemis-landing.jpg", alt: { en: "Live Artemis banking homepage", es: "Página principal de Artemis publicada" } },
-      { src: "/images/projects/artemis-login.jpg", alt: { en: "Actual secure access screen", es: "Pantalla real de acceso" } }
+      { src: "/images/projects/artemis-cashier-dashboard-demo.png", alt: { en: "Cashier dashboard · synthetic local test of proposed fix", es: "Panel del cajero · prueba local con datos ficticios y corrección propuesta" } },
+      { src: "/images/projects/artemis-cashier-history-demo.png", alt: { en: "Operation history · synthetic local test", es: "Historial de operaciones · prueba local con datos ficticios" } },
+      { src: "/images/projects/artemis-landing.jpg", alt: { en: "Live academic banking homepage", es: "Página principal de la banca académica publicada" } }
     ]
   },
   "ETLVentas": { logo: { src: "/images/projects/etl-logo.png", alt: { en: "ETLVentas dashboard icon", es: "Icono del dashboard ETLVentas" } }, gallery: [
-    { src: "/images/projects/etl-overview-dark.jpg", alt: { en: "Analytics dashboard · synthetic demo data", es: "Dashboard analítico · datos ficticios de demostración" } },
-    { src: "/images/projects/etl-breakdown-dark.jpg", alt: { en: "Sales breakdown · synthetic demo data", es: "Desglose de ventas · datos ficticios de demostración" } },
+    { src: "/images/projects/etl-transform-overview.jpg", alt: { en: "Analytics dashboard · synthetic CSV/API transformation results", es: "Dashboard analítico · resultados sintéticos de transformación CSV/API" } },
+    { src: "/images/projects/etl-transform-breakdown.jpg", alt: { en: "Sales breakdown · synthetic demo data", es: "Desglose de ventas · datos ficticios de demostración" } },
     { src: "/images/projects/etl-architecture.png", alt: { en: "Data warehouse architecture from documentation", es: "Arquitectura del data warehouse, documentación original" } },
     { src: "/images/projects/etl-flow.png", alt: { en: "ETL processing flow from documentation", es: "Flujo ETL, documentación original" } }
   ] },
   "Méridas": { logo: { src: "/images/projects/meridas-logo.svg", alt: { en: "Méridas logo", es: "Logo de Méridas" } } },
   "Proxmox Homelab": { gallery: [{ src: "/images/projects/proxmox-homelab.svg", alt: { en: "High-level architecture diagram (not a screenshot)", es: "Diagrama de arquitectura general (no es una captura)" } }] },
   "ImportCost Pro": { logo: { src: "/images/projects/importcost-logo.png", alt: { en: "ImportCost Pro mark from the application", es: "Icono de ImportCost Pro del sistema" } }, gallery: [
-    { src: "/images/projects/importcost-dashboard.jpg", alt: { en: "Live operations dashboard", es: "Dashboard real de operaciones" } },
-    { src: "/images/projects/importcost-calculator.jpg", alt: { en: "Actual import order form", es: "Formulario real de orden de importación" } }
+    { src: "/images/projects/importcost-order-demo.png", alt: { en: "Import order with products and expenses · synthetic local test", es: "Orden con productos y gastos · prueba local con datos ficticios" } },
+    { src: "/images/projects/importcost-landed-cost-demo.png", alt: { en: "Landed cost calculation · synthetic test of proposed fix", es: "Cálculo de costo en destino · prueba ficticia de corrección propuesta" } },
+    { src: "/images/projects/importcost-invoice-demo.png", alt: { en: "Calculated invoice view · fictional order", es: "Vista de factura calculada · orden ficticia" } }
   ] },
   "Aeris Flights": {
     logo: { src: "/images/projects/aeris-logo.png", alt: { en: "Aeris application icon", es: "Icono de la aplicación Aeris" } },
