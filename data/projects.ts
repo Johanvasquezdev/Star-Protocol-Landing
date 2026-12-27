@@ -22,7 +22,9 @@ const projectMedia: Record<string, Pick<Project, "logo" | "gallery">> = {
       { src: "/images/projects/artemis-login.jpg", alt: { en: "Actual secure access screen", es: "Pantalla real de acceso" } }
     ]
   },
-  "ETLVentas": { gallery: [
+  "ETLVentas": { logo: { src: "/images/projects/etl-logo.png", alt: { en: "ETLVentas dashboard icon", es: "Icono del dashboard ETLVentas" } }, gallery: [
+    { src: "/images/projects/etl-overview-dark.jpg", alt: { en: "Analytics dashboard · synthetic demo data", es: "Dashboard analítico · datos ficticios de demostración" } },
+    { src: "/images/projects/etl-breakdown-dark.jpg", alt: { en: "Sales breakdown · synthetic demo data", es: "Desglose de ventas · datos ficticios de demostración" } },
     { src: "/images/projects/etl-architecture.png", alt: { en: "Data warehouse architecture from documentation", es: "Arquitectura del data warehouse, documentación original" } },
     { src: "/images/projects/etl-flow.png", alt: { en: "ETL processing flow from documentation", es: "Flujo ETL, documentación original" } }
   ] },
@@ -32,7 +34,21 @@ const projectMedia: Record<string, Pick<Project, "logo" | "gallery">> = {
     { src: "/images/projects/importcost-dashboard.jpg", alt: { en: "Live operations dashboard", es: "Dashboard real de operaciones" } },
     { src: "/images/projects/importcost-calculator.jpg", alt: { en: "Actual import order form", es: "Formulario real de orden de importación" } }
   ] },
-  "Aeris Flights": { logo: { src: "/images/projects/aeris-logo.png", alt: { en: "Aeris application icon", es: "Icono de la aplicación Aeris" } } }
+  "Aeris Flights": {
+    logo: { src: "/images/projects/aeris-logo.png", alt: { en: "Aeris application icon", es: "Icono de la aplicación Aeris" } },
+    gallery: [
+      { src: "/images/projects/aeris-flight-search-legacy.jpg", alt: { en: "Flight search · local demo data", es: "Búsqueda de vuelos · datos de demostración local" } },
+      { src: "/images/projects/aeris-flight-board-legacy.jpg", alt: { en: "Flight board · local demo data", es: "Tablero de vuelos · datos de demostración local" } },
+      { src: "/images/projects/aeris-home-legacy.jpg", alt: { en: "Application homepage · local demo", es: "Página principal · demo local" } }
+    ]
+  },
+  "Real Estate App": {
+    logo: { src: "/images/projects/realestate-logo.png", alt: { en: "RealEstate application mark", es: "Icono de RealEstate" } },
+    gallery: [
+      { src: "/images/projects/realestate-catalog-full.jpg", alt: { en: "Property catalogue · local demo listings", es: "Catálogo de propiedades · datos ficticios locales" } },
+      { src: "/images/projects/realestate-home.jpg", alt: { en: "Actual Razor application homepage · local demo", es: "Página principal real de la aplicación Razor · demo local" } }
+    ]
+  }
 };
 const projectEntries: Project[] = [
   {
@@ -85,7 +101,7 @@ const projectEntries: Project[] = [
       en: "Frames everyday financial actions as a focused product experience with room for secure, maintainable system design.",
       es: "Presenta las acciones financieras diarias como una experiencia enfocada, con espacio para un sistema seguro y mantenible."
     },
-    role: { en: "Product concept, interface direction, system architecture", es: "Concepto de producto, direccion de interfaz, arquitectura de sistema" },
+    role: { en: "My contribution: cashier portal and banking transaction workflows", es: "Mi contribución: portal de cajero y flujos de operaciones bancarias" },
     tags: ["FinTech", "Banking", "Product Design"],
     stack: [".NET", "ASP.NET Core", "C#", "MVC"],
     accent: "magenta",
@@ -149,11 +165,11 @@ const projectEntries: Project[] = [
       en: "Turns scattered appointment handling into a clearer clinical workflow with role-aware product thinking.",
       es: "Convierte la gestion dispersa de citas en un flujo clinico mas claro con criterio por roles."
     },
-    role: { en: "Product architecture, UI flow, backend modeling", es: "Arquitectura de producto, flujo UI, modelado backend" },
+    role: { en: "My contribution: patient portal and administration panel; team desktop doctor application", es: "Mi contribución: portal del paciente y panel administrativo; aplicación de escritorio médica en equipo" },
     tags: ["HealthTech", "Scheduling", "Full-Stack"],
     stack: ["Next.js", ".NET", "PostgreSQL", "API design"],
     accent: "cyan",
-    github: "https://github.com/Johanvasquezdev/MedAgenda",
+    github: "https://github.com/Johanvasquezdev/MedAgenda/tree/main",
     demo: "https://medagenda.me"
   },
   {
