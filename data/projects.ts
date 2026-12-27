@@ -2,6 +2,43 @@ import type { Project } from "@/types";
 
 export const featuredProjects: Project[] = [
   {
+    name: "PyroGravity",
+    type: { en: "Scientific Computing / AI & Data", es: "Computación científica / IA y datos" },
+    status: { en: "NASA Space Apps Challenge", es: "NASA Space Apps Challenge" },
+    description: {
+      en: "An interactive research platform for exploring combustion in microgravity, built around 21 experimental data tables from 19 NASA investigations.",
+      es: "Una plataforma interactiva de investigación para explorar la combustión en microgravedad, basada en 21 tablas experimentales de 19 investigaciones de la NASA."
+    },
+    impact: {
+      en: "Team project connecting scientific analysis with evidence retrieval and source citations for traceable answers.",
+      es: "Proyecto en equipo que conecta el análisis científico con la recuperación de evidencia y las citas de fuentes para obtener respuestas trazables."
+    },
+    role: { en: "My contribution: AI / RAG, evidence retrieval and citations", es: "Mi contribución: IA / RAG, recuperación de evidencia y citas" },
+    tags: ["Scientific Data", "AI / RAG", "Python", "AWS"],
+    stack: ["Python", "FastAPI", "React", "RAG", "AWS"],
+    accent: "magenta",
+    image: { src: "/images/projects/pyrogravity.jpg", alt: { en: "PyroGravity experimental data visualization (FLEX)", es: "Visualización de datos experimentales de PyroGravity (FLEX)" } },
+    github: "https://github.com/Johanvasquezdev/Pyrogravity"
+  },
+  {
+    name: "Proxmox Homelab",
+    type: { en: "Infrastructure / Platform Engineering", es: "Infraestructura / Ingeniería de plataformas" },
+    status: { en: "Personal lab", es: "Laboratorio personal" },
+    description: {
+      en: "A self-hosted infrastructure lab built on Proxmox VE with Linux virtual machines, containerized services and dedicated network storage.",
+      es: "Un laboratorio de infraestructura autogestionada sobre Proxmox VE con máquinas virtuales Linux, servicios en contenedores y almacenamiento dedicado en red."
+    },
+    impact: {
+      en: "Hands-on practice in service deployment, monitoring, remote access, storage integration and incident troubleshooting.",
+      es: "Experiencia práctica en despliegue de servicios, monitoreo, acceso remoto, integración de almacenamiento y diagnóstico de incidentes."
+    },
+    role: { en: "Infrastructure design, virtualization, deployment and operations", es: "Diseño de infraestructura, virtualización, despliegue y operaciones" },
+    tags: ["Proxmox VE", "Docker", "Linux", "Networking", "NFS"],
+    stack: ["Proxmox VE", "Docker", "Linux", "NFS", "Uptime Kuma", "Tailscale"],
+    accent: "cyan",
+    image: { src: "/images/projects/proxmox-homelab.svg", alt: { en: "High-level Proxmox homelab architecture diagram", es: "Diagrama de arquitectura general del homelab Proxmox" } }
+  },
+  {
     name: "Artemis Banking Pro",
     type: {
       en: "FinTech / Banking Product",
