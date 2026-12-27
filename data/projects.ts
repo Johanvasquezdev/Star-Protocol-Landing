@@ -1,6 +1,40 @@
 import type { Project } from "@/types";
 
-export const featuredProjects: Project[] = [
+const projectMedia: Record<string, Pick<Project, "logo" | "gallery">> = {
+  "MedAgenda": {
+    logo: { src: "/images/projects/medagenda-logo.svg", alt: { en: "MedAgenda logo", es: "Logo de MedAgenda" } },
+    gallery: [
+      { src: "/images/projects/medagenda-live.jpg", alt: { en: "Live public landing page", es: "Página principal del sistema publicado" } },
+      { src: "/images/projects/medagenda-login.jpg", alt: { en: "Actual login page", es: "Inicio de sesión real" } }
+    ]
+  },
+  "PyroGravity": {
+    logo: { src: "/images/projects/pyrogravity-logo.png", alt: { en: "PyroGravity logo", es: "Logo de PyroGravity" } },
+    gallery: [
+      { src: "/images/projects/pyrogravity-assistant.jpg", alt: { en: "Scientific assistant interface", es: "Interfaz del asistente científico" } },
+      { src: "/images/projects/pyrogravity.jpg", alt: { en: "FLEX experiment visualization", es: "Visualización del experimento FLEX" } }
+    ]
+  },
+  "Artemis Banking Pro": {
+    logo: { src: "/images/projects/artemis-logo.svg", alt: { en: "Artemis Banking Pro mark", es: "Marca de Artemis Banking Pro" } },
+    gallery: [
+      { src: "/images/projects/artemis-landing.jpg", alt: { en: "Live Artemis banking homepage", es: "Página principal de Artemis publicada" } },
+      { src: "/images/projects/artemis-login.jpg", alt: { en: "Actual secure access screen", es: "Pantalla real de acceso" } }
+    ]
+  },
+  "ETLVentas": { gallery: [
+    { src: "/images/projects/etl-architecture.png", alt: { en: "Data warehouse architecture from documentation", es: "Arquitectura del data warehouse, documentación original" } },
+    { src: "/images/projects/etl-flow.png", alt: { en: "ETL processing flow from documentation", es: "Flujo ETL, documentación original" } }
+  ] },
+  "Méridas": { logo: { src: "/images/projects/meridas-logo.svg", alt: { en: "Méridas logo", es: "Logo de Méridas" } } },
+  "Proxmox Homelab": { gallery: [{ src: "/images/projects/proxmox-homelab.svg", alt: { en: "High-level architecture diagram (not a screenshot)", es: "Diagrama de arquitectura general (no es una captura)" } }] },
+  "ImportCost Pro": { logo: { src: "/images/projects/importcost-logo.png", alt: { en: "ImportCost Pro mark from the application", es: "Icono de ImportCost Pro del sistema" } }, gallery: [
+    { src: "/images/projects/importcost-dashboard.jpg", alt: { en: "Live operations dashboard", es: "Dashboard real de operaciones" } },
+    { src: "/images/projects/importcost-calculator.jpg", alt: { en: "Actual import order form", es: "Formulario real de orden de importación" } }
+  ] },
+  "Aeris Flights": { logo: { src: "/images/projects/aeris-logo.png", alt: { en: "Aeris application icon", es: "Icono de la aplicación Aeris" } } }
+};
+const projectEntries: Project[] = [
   {
     name: "PyroGravity",
     type: { en: "Scientific Computing / AI & Data", es: "Computación científica / IA y datos" },
@@ -17,7 +51,6 @@ export const featuredProjects: Project[] = [
     tags: ["Scientific Data", "AI / RAG", "Python", "AWS"],
     stack: ["Python", "FastAPI", "React", "RAG", "AWS"],
     accent: "magenta",
-    image: { src: "/images/projects/pyrogravity.jpg", alt: { en: "PyroGravity experimental data visualization (FLEX)", es: "Visualización de datos experimentales de PyroGravity (FLEX)" } },
     github: "https://github.com/Johanvasquezdev/Pyrogravity"
   },
   {
@@ -36,7 +69,6 @@ export const featuredProjects: Project[] = [
     tags: ["Proxmox VE", "Docker", "Linux", "Networking", "NFS"],
     stack: ["Proxmox VE", "Docker", "Linux", "NFS", "Uptime Kuma", "Tailscale"],
     accent: "cyan",
-    image: { src: "/images/projects/proxmox-homelab.svg", alt: { en: "High-level Proxmox homelab architecture diagram", es: "Diagrama de arquitectura general del homelab Proxmox" } }
   },
   {
     name: "Artemis Banking Pro",
@@ -44,7 +76,7 @@ export const featuredProjects: Project[] = [
       en: "FinTech / Banking Product",
       es: "FinTech / Producto bancario"
     },
-    status: { en: "Private Project", es: "Proyecto privado" },
+    status: { en: "Banking platform", es: "Plataforma bancaria" },
     description: {
       en: "A banking product project focused on clearer account workflows, financial operations, and a polished digital banking experience.",
       es: "Un proyecto bancario enfocado en flujos claros de cuentas, operaciones financieras y una experiencia digital pulida."
@@ -55,8 +87,10 @@ export const featuredProjects: Project[] = [
     },
     role: { en: "Product concept, interface direction, system architecture", es: "Concepto de producto, direccion de interfaz, arquitectura de sistema" },
     tags: ["FinTech", "Banking", "Product Design"],
+    stack: [".NET", "ASP.NET Core", "C#", "MVC"],
     accent: "magenta",
-    github: "https://github.com/Johanvasquezdev/ArtemisBankingPro"
+    github: "https://github.com/Johanvasquezdev/ArtemisBankingPro",
+    demo: "https://artemisbankingpro.up.railway.app/"
   },
   {
     name: "Aeris Flights",
@@ -77,7 +111,6 @@ export const featuredProjects: Project[] = [
     tags: ["Next.js", ".NET 8", "Clean Architecture", "Aviation"],
     stack: ["Next.js", "React 19", ".NET 8", "EF Core", "SQL Server", "Docker"],
     accent: "cyan",
-    image: { src: "https://opengraph.githubassets.com/1/Johanvasquezdev/Aeris-SIV", alt: { en: "Aeris Flights repository preview", es: "Vista previa del repositorio Aeris Flights" } },
     github: "https://github.com/Johanvasquezdev/Aeris-SIV"
   },
   {
@@ -99,7 +132,6 @@ export const featuredProjects: Project[] = [
     tags: ["Data Engineering", ".NET 9", "SQL Server", "Power BI"],
     stack: [".NET 9", "EF Core", "SQL Server", "Worker Service", "Power BI"],
     accent: "violet",
-    image: { src: "/images/etlventas.jpg", alt: { en: "ETLVentas data warehouse preview", es: "Vista previa del data warehouse ETLVentas" } },
     github: "https://github.com/Johanvasquezdev/ETLVentas-Warehouse"
   },
   {
@@ -119,33 +151,31 @@ export const featuredProjects: Project[] = [
     },
     role: { en: "Product architecture, UI flow, backend modeling", es: "Arquitectura de producto, flujo UI, modelado backend" },
     tags: ["HealthTech", "Scheduling", "Full-Stack"],
-    stack: ["Next.js", "API design", "Database modeling", "Auth"],
+    stack: ["Next.js", ".NET", "PostgreSQL", "API design"],
     accent: "cyan",
-    image: { src: "/images/projects/medagenda.jpg", alt: { en: "MedAgenda dashboard mockup", es: "Mockup de MedAgenda" } },
     github: "https://github.com/Johanvasquezdev/MedAgenda",
     demo: "https://medagenda.me"
   },
   {
-    name: "SupportMind AI",
+    name: "Méridas",
     type: {
-      en: "B2B SaaS / AI Support Assistant",
-      es: "B2B SaaS / Asistente de soporte con IA"
+      en: "AI / Internal Support Assistant",
+      es: "IA / Asistente de soporte interno"
     },
     status: { en: "In Progress", es: "En progreso" },
     description: {
-      en: "A B2B support assistant concept for turning internal documentation into searchable, AI-assisted answers and support workflows.",
-      es: "Un concepto B2B para convertir documentacion interna en respuestas asistidas por IA y flujos de soporte consultables."
+      en: "An AI support assistant for turning internal documentation into searchable, AI-assisted answers and support workflows.",
+      es: "Un asistente de soporte para convertir documentacion interna en respuestas asistidas por IA y flujos de soporte consultables."
     },
     impact: {
       en: "Explores RAG, vector search, analytics, and backend architecture through a practical support automation product.",
       es: "Explora RAG, busqueda vectorial, analitica y arquitectura backend mediante un producto practico de automatizacion."
     },
-    role: { en: "SaaS concept, RAG workflow, backend system design", es: "Concepto SaaS, flujo RAG, diseno de sistema backend" },
-    tags: ["SaaS", "AI", "RAG"],
-    stack: ["LangChain", "Pinecone", "Node.js", "Analytics"],
+    role: { en: "AI product, RAG workflow, backend system design", es: "Producto de IA, flujo RAG, diseño de sistema backend" },
+    tags: ["AI", "RAG", "Support"],
+    stack: ["Next.js", "NestJS", "PostgreSQL", "Pinecone", "Cohere"],
     accent: "violet",
-    image: { src: "/images/projects/supportmind.jpg", alt: { en: "SupportMind AI dashboard mockup", es: "Mockup de SupportMind AI" } },
-    github: "https://github.com/Johanvasquezdev/supportmind-ai"
+    github: "https://github.com/Johanvasquezdev/Meridas-Assistant"
   },
   {
     name: "ImportCost Pro",
@@ -164,9 +194,8 @@ export const featuredProjects: Project[] = [
     },
     role: { en: "Workflow design, calculation logic, full-stack implementation", es: "Diseno de flujo, logica de calculo, implementacion full-stack" },
     tags: ["Business Tool", "Finance", "Logistics"],
-    stack: ["React", "TypeScript", "Forms", "Validation"],
+    stack: ["ASP.NET Core", "C#", "MVC", "Forms", "Validation"],
     accent: "magenta",
-    image: { src: "/images/projects/importcost.jpg", alt: { en: "ImportCost Pro dashboard mockup", es: "Mockup de ImportCost Pro" } },
     github: "https://github.com/Johanvasquezdev/ImportCost-Pro",
     demo: "https://importcost-pro.onrender.com"
   },
@@ -189,11 +218,12 @@ export const featuredProjects: Project[] = [
     tags: ["Real Estate", ".NET 9", "Clean Architecture", "C#"],
     stack: [".NET 9", "EF Core", "SQL Server", "Docker"],
     accent: "violet",
-    image: { src: "/images/projects/realestate.jpg", alt: { en: "Real Estate App dashboard mockup", es: "Mockup de Real Estate App" } },
     github: "https://github.com/Johanvasquezdev/RealStateApp",
-    demo: "https://realestateapp-bh1u.onrender.com/"
+
   }
 ];
+
+export const featuredProjects: Project[] = projectEntries.map(project => ({ ...project, ...projectMedia[project.name] }));
 
 export const labProjects: Project[] = [
   {
