@@ -5,7 +5,7 @@
 
   export let locale: 'en' | 'es' = 'en';
   $: t = translations[locale];
-  const priority = ['MedAgenda', 'PyroGravity', 'Artemis Banking Pro', 'Méridas', 'Proxmox Homelab'];
+  const priority = ['MedAgenda', 'PyroGravity', 'Artemis Banking Pro', 'Méridas', 'Armelis', 'Proxmox Homelab'];
   const lead = priority.slice(0,2).map(name => featuredProjects.find(p=>p.name === name)).filter(Boolean) as typeof featuredProjects;
   const supporting = priority.slice(2).map(name => featuredProjects.find(p=>p.name === name)).filter(Boolean) as typeof featuredProjects;
   const others = featuredProjects.filter(p=>!priority.includes(p.name));
@@ -46,11 +46,11 @@
   .project-count small {display:block;color:#9db7c5;font-size:11px;letter-spacing:.12em;margin-top:8px;text-transform:uppercase}
   .lead-grid,.support-grid,.more-grid {display:grid;gap:20px;align-items:stretch}
   .lead-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
-  .support-grid {grid-template-columns:repeat(3,minmax(0,1fr));margin-top:20px}
+  .support-grid {grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px}
   .more-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
   .more-intro {display:flex;align-items:end;justify-content:space-between;gap:15px;margin:56px 0 20px;border-bottom:1px solid #264357;padding-bottom:15px}
   .more-intro h3 {color:#f4f9fc;font-size:25px;letter-spacing:-.03em;font-weight:650}
   .more-intro span {color:#97b1be;font-size:13px}
-  @media(max-width:1000px){.support-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.support-grid>:last-child{grid-column:1/-1}}
+  @media(max-width:1000px){.support-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:680px){.lead-grid,.support-grid,.more-grid{grid-template-columns:1fr}.section-intro{align-items:start}.project-count{font-size:25px}.more-intro{align-items:start;flex-direction:column}.projects-section{padding-top:38px;padding-bottom:38px}}
 </style>

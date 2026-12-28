@@ -29,6 +29,7 @@ export type Project = {
   accent?: "cyan" | "violet" | "magenta";
   github?: string;
   demo?: string;
+  download?: string;
 };
 
 export type TimelineItem = {

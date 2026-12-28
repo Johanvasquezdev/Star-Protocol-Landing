@@ -56,6 +56,26 @@ const projectMedia: Record<string, Pick<Project, "logo" | "gallery">> = {
 };
 const projectEntries: Project[] = [
   {
+    name: "Armelis",
+    type: { en: "Cybersecurity / Application Security Intelligence", es: "Ciberseguridad / Inteligencia de seguridad de aplicaciones" },
+    status: { en: "Open source · Windows release", es: "Código abierto · versión para Windows" },
+    description: {
+      en: "An open-source application security platform that combines Trivy, Semgrep and Gitleaks findings into attack-path models and prioritized remediation workflows.",
+      es: "Una plataforma de seguridad de aplicaciones de código abierto que unifica hallazgos de Trivy, Semgrep y Gitleaks en rutas de ataque y flujos de remediación priorizados."
+    },
+    impact: {
+      en: "Helps AI-assisted development teams and SOC analysts identify reachable risks, prioritize fixes and verify remediation through rescans.",
+      es: "Ayuda a equipos que desarrollan con IA y analistas SOC a identificar riesgos alcanzables, priorizar correcciones y verificar la remediación mediante nuevos análisis."
+    },
+    role: { en: "Architecture and implementation", es: "Arquitectura e implementación" },
+    tags: ["AppSec", "Attack Paths", "DevSecOps", "FOSS"],
+    stack: ["TypeScript", "Next.js", "Tauri", "Trivy", "Semgrep", "Gitleaks"],
+    accent: "cyan",
+    logo: { src: "/images/projects/armelis-logo.png", alt: { en: "Armelis logo", es: "Logo de Armelis" } },
+    github: "https://github.com/Johanvasquezdev/Armelis",
+    download: "https://github.com/Johanvasquezdev/Armelis/releases/tag/v0.1.4"
+  },
+  {
     name: "PyroGravity",
     type: { en: "Scientific Computing / AI & Data", es: "Computación científica / IA y datos" },
     status: { en: "NASA Space Apps Challenge", es: "NASA Space Apps Challenge" },

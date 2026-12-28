@@ -73,6 +73,9 @@
     {#if project.demo}
       <a class="primary" href={project.demo} target="_blank" rel="noreferrer">{isEs ? 'Ver sistema' : 'Live demo'} <ArrowUpRight size={16}/></a>
     {/if}
+    {#if project.download}
+      <a class="primary" href={project.download} target="_blank" rel="noreferrer">{isEs ? 'Descargar Windows' : 'Download for Windows'} <ArrowUpRight size={16}/></a>
+    {/if}
     {#if project.github}
       <a class="secondary" href={project.github} target="_blank" rel="noreferrer"><Github size={16}/> GitHub <ArrowUpRight size={14}/></a>
     {/if}
