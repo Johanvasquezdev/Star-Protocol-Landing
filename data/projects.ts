@@ -238,7 +238,7 @@ const projectEntries: Project[] = [
     stack: ["ASP.NET Core", "C#", "MVC", "Forms", "Validation"],
     accent: "magenta",
     github: "https://github.com/Johanvasquezdev/ImportCost-Pro",
-    demo: "https://importcost-pro.onrender.com"
+    demo: "https://importcost-web-production.up.railway.app/"
   },
   {
     name: "Real Estate App",
