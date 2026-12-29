@@ -60,19 +60,25 @@ const projectEntries: Project[] = [
     type: { en: "Cybersecurity / Application Security Intelligence", es: "Ciberseguridad / Inteligencia de seguridad de aplicaciones" },
     status: { en: "Open source · Windows release", es: "Código abierto · versión para Windows" },
     description: {
-      en: "An open-source application security platform that combines Trivy, Semgrep and Gitleaks findings into attack-path models and prioritized remediation workflows.",
-      es: "Una plataforma de seguridad de aplicaciones de código abierto que unifica hallazgos de Trivy, Semgrep y Gitleaks en rutas de ataque y flujos de remediación priorizados."
+      en: "An open-source application security platform that organizes Trivy findings into hypothesized attack paths and prioritized remediation workflows, with a desktop app, web console and CLI.",
+      es: "Una plataforma de seguridad de aplicaciones de código abierto que organiza hallazgos de Trivy en hipótesis de rutas de ataque y flujos de remediación priorizados, con app de escritorio, consola web y CLI."
     },
     impact: {
-      en: "Helps AI-assisted development teams and SOC analysts identify reachable risks, prioritize fixes and verify remediation through rescans.",
-      es: "Ayuda a equipos que desarrollan con IA y analistas SOC a identificar riesgos alcanzables, priorizar correcciones y verificar la remediación mediante nuevos análisis."
+      en: "Helps security and development teams inspect candidate exposure paths and prioritize fixes. Additional scanner adapters are planned.",
+      es: "Ayuda a equipos de seguridad y desarrollo a inspeccionar posibles rutas de exposición y priorizar correcciones. Se planifican adaptadores para otros escáneres."
     },
     role: { en: "Architecture and implementation", es: "Arquitectura e implementación" },
     tags: ["AppSec", "Attack Paths", "DevSecOps", "FOSS"],
-    stack: ["TypeScript", "Next.js", "Tauri", "Trivy", "Semgrep", "Gitleaks"],
+    stack: ["TypeScript", "Next.js", "Tauri", "Trivy"],
     accent: "cyan",
     logo: { src: "/images/projects/armelis-logo.png", alt: { en: "Armelis logo", es: "Logo de Armelis" } },
+    gallery: [
+      { src: "/images/projects/armelis-desktop-demo.png", alt: { en: "Armelis desktop · example attack path", es: "Armelis escritorio · ruta de ataque de ejemplo" } },
+      { src: "/images/projects/armelis-console-demo.png", alt: { en: "Web console · Trivy fixture, hypothesized paths", es: "Consola web · ejemplo Trivy, rutas hipotéticas" } },
+      { src: "/images/projects/armelis-landing-preview.png", alt: { en: "Redesigned landing page · review preview", es: "Página rediseñada · vista previa de revisión" } }
+    ],
     github: "https://github.com/Johanvasquezdev/Armelis",
+    demo: "https://armelis-web.vercel.app/",
     download: "https://github.com/Johanvasquezdev/Armelis/releases/tag/v0.1.4"
   },
   {
