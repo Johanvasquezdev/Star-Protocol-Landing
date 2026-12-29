@@ -32,7 +32,7 @@ const projectMedia: Record<string, Pick<Project, "logo" | "gallery">> = {
     { src: "/images/projects/etl-flow.png", alt: { en: "ETL processing flow from documentation", es: "Flujo ETL, documentación original" } }
   ] },
   "Méridas": { logo: { src: "/images/projects/meridas-logo.svg", alt: { en: "Méridas logo", es: "Logo de Méridas" } } },
-  "Proxmox Homelab": { gallery: [{ src: "/images/projects/proxmox-homelab.svg", alt: { en: "High-level architecture diagram (not a screenshot)", es: "Diagrama de arquitectura general (no es una captura)" } }] },
+  "Proxmox Homelab": { gallery: [{ src: "/images/projects/proxmox-datacenter.png", alt: { en: "Actual Proxmox datacenter with three running virtual machines", es: "Datacenter Proxmox real con tres máquinas virtuales activas" } }, { src: "/images/projects/proxmox-homelab.svg", alt: { en: "High-level architecture diagram (not a screenshot)", es: "Diagrama de arquitectura general (no es una captura)" } }] },
   "ImportCost Pro": { logo: { src: "/images/projects/importcost-brand-mark.webp", alt: { en: "ImportCost Pro brand mark", es: "Marca de ImportCost Pro" } }, gallery: [
     { src: "/images/projects/importcost-order-demo.png", alt: { en: "Import order with products and expenses · synthetic local test", es: "Orden con productos y gastos · prueba local con datos ficticios" } },
     { src: "/images/projects/importcost-landed-cost-demo.png", alt: { en: "Landed cost calculation · synthetic test of proposed fix", es: "Cálculo de costo en destino · prueba ficticia de corrección propuesta" } },
