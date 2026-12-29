@@ -91,7 +91,8 @@ const projectEntries: Project[] = [
     tags: ["Scientific Data", "AI / RAG", "Python", "AWS"],
     stack: ["Python", "FastAPI", "React", "RAG", "AWS"],
     accent: "magenta",
-    github: "https://github.com/Johanvasquezdev/Pyrogravity"
+    github: "https://github.com/Johanvasquezdev/Pyrogravity",
+    demo: "https://d1spxqlrdcakje.cloudfront.net/"
   },
   {
     name: "Proxmox Homelab",
