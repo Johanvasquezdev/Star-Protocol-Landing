@@ -33,7 +33,7 @@ const projectMedia: Record<string, Pick<Project, "logo" | "gallery">> = {
   ] },
   "Méridas": { logo: { src: "/images/projects/meridas-logo.svg", alt: { en: "Méridas logo", es: "Logo de Méridas" } } },
   "Proxmox Homelab": { gallery: [{ src: "/images/projects/proxmox-homelab.svg", alt: { en: "High-level architecture diagram (not a screenshot)", es: "Diagrama de arquitectura general (no es una captura)" } }] },
-  "ImportCost Pro": { logo: { src: "/images/projects/importcost-logo.png", alt: { en: "ImportCost Pro mark from the application", es: "Icono de ImportCost Pro del sistema" } }, gallery: [
+  "ImportCost Pro": { logo: { src: "/images/projects/importcost-brand-mark.webp", alt: { en: "ImportCost Pro brand mark", es: "Marca de ImportCost Pro" } }, gallery: [
     { src: "/images/projects/importcost-order-demo.png", alt: { en: "Import order with products and expenses · synthetic local test", es: "Orden con productos y gastos · prueba local con datos ficticios" } },
     { src: "/images/projects/importcost-landed-cost-demo.png", alt: { en: "Landed cost calculation · synthetic test of proposed fix", es: "Cálculo de costo en destino · prueba ficticia de corrección propuesta" } },
     { src: "/images/projects/importcost-invoice-demo.png", alt: { en: "Calculated invoice view · fictional order", es: "Vista de factura calculada · orden ficticia" } }
