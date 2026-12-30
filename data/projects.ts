@@ -32,8 +32,13 @@ const projectMedia: Record<string, Pick<Project, "logo" | "gallery">> = {
     { src: "/images/projects/etl-flow.png", alt: { en: "ETL processing flow from documentation", es: "Flujo ETL, documentación original" } }
   ] },
   "Méridas": { logo: { src: "/images/projects/meridas-logo.svg", alt: { en: "Méridas logo", es: "Logo de Méridas" } } },
-  "Proxmox Homelab": { gallery: [{ src: "/images/projects/proxmox-datacenter.png", alt: { en: "Actual Proxmox datacenter with three running virtual machines", es: "Datacenter Proxmox real con tres máquinas virtuales activas" } }, { src: "/images/projects/proxmox-homelab.svg", alt: { en: "High-level architecture diagram (not a screenshot)", es: "Diagrama de arquitectura general (no es una captura)" } }] },
+  "Proxmox Homelab": { gallery: [
+    { src: "/images/projects/proxmox-homepage-current.png", alt: { en: "Actual Homepage service catalog · Forgejo monitoring reported HTTP 500 at capture", es: "Catálogo real de servicios en Homepage · el monitor de Forgejo informó HTTP 500 al capturar" } },
+    { src: "/images/projects/proxmox-datacenter.png", alt: { en: "Actual Proxmox datacenter with three running virtual machines", es: "Datacenter Proxmox real con tres máquinas virtuales activas" } },
+    { src: "/images/projects/proxmox-homelab.svg", alt: { en: "High-level architecture diagram (not a screenshot)", es: "Diagrama de arquitectura general (no es una captura)" } }
+  ] },
   "ImportCost Pro": { logo: { src: "/images/projects/importcost-brand-mark.webp", alt: { en: "ImportCost Pro brand mark", es: "Marca de ImportCost Pro" } }, gallery: [
+    { src: "/images/projects/importcost-personal-live.png", alt: { en: "Published personal import calculator · direct shipping and courier options", es: "Calculadora personal publicada · opciones de envío directo y courier" } },
     { src: "/images/projects/importcost-order-demo.png", alt: { en: "Import order with products and expenses · synthetic local test", es: "Orden con productos y gastos · prueba local con datos ficticios" } },
     { src: "/images/projects/importcost-landed-cost-demo.png", alt: { en: "Landed cost calculation · synthetic test of proposed fix", es: "Cálculo de costo en destino · prueba ficticia de corrección propuesta" } },
     { src: "/images/projects/importcost-invoice-demo.png", alt: { en: "Calculated invoice view · fictional order", es: "Vista de factura calculada · orden ficticia" } }
@@ -73,9 +78,9 @@ const projectEntries: Project[] = [
     accent: "cyan",
     logo: { src: "/images/projects/armelis-logo.png", alt: { en: "Armelis logo", es: "Logo de Armelis" } },
     gallery: [
+      { src: "/images/projects/armelis-landing-live.png", alt: { en: "Published Armelis landing page · illustrative attack path", es: "Página de Armelis publicada · ruta de ataque ilustrativa" } },
       { src: "/images/projects/armelis-desktop-demo.png", alt: { en: "Armelis desktop · example attack path", es: "Armelis escritorio · ruta de ataque de ejemplo" } },
-      { src: "/images/projects/armelis-console-demo.png", alt: { en: "Web console · Trivy fixture, hypothesized paths", es: "Consola web · ejemplo Trivy, rutas hipotéticas" } },
-      { src: "/images/projects/armelis-landing-preview.png", alt: { en: "Redesigned landing page · review preview", es: "Página rediseñada · vista previa de revisión" } }
+      { src: "/images/projects/armelis-console-demo.png", alt: { en: "Web console · Trivy fixture, hypothesized paths", es: "Consola web · ejemplo Trivy, rutas hipotéticas" } }
     ],
     github: "https://github.com/Johanvasquezdev/Armelis",
     demo: "https://armelis-web.vercel.app/",
@@ -105,16 +110,16 @@ const projectEntries: Project[] = [
     type: { en: "Infrastructure / Platform Engineering", es: "Infraestructura / Ingeniería de plataformas" },
     status: { en: "Personal lab", es: "Laboratorio personal" },
     description: {
-      en: "A self-hosted infrastructure lab built on Proxmox VE with Linux virtual machines, containerized services and dedicated network storage.",
-      es: "Un laboratorio de infraestructura autogestionada sobre Proxmox VE con máquinas virtuales Linux, servicios en contenedores y almacenamiento dedicado en red."
+      en: "A self-hosted infrastructure lab built on Proxmox VE with Linux virtual machines, Docker services, dedicated network storage and a centralized Homepage dashboard.",
+      es: "Un laboratorio de infraestructura autogestionada sobre Proxmox VE con máquinas virtuales Linux, servicios Docker, almacenamiento dedicado en red y un panel centralizado Homepage."
     },
     impact: {
-      en: "Hands-on practice in service deployment, monitoring, remote access, storage integration and incident troubleshooting.",
-      es: "Experiencia práctica en despliegue de servicios, monitoreo, acceso remoto, integración de almacenamiento y diagnóstico de incidentes."
+      en: "Hands-on practice in deployment, monitoring and private remote access. The service catalog brings together Nextcloud, Vaultwarden, Pi-hole, n8n, Open WebUI, Hermes Agent, Actual Budget and ntfy; Forgejo is under availability troubleshooting.",
+      es: "Experiencia práctica en despliegue, monitoreo y acceso remoto privado. El catálogo reúne Nextcloud, Vaultwarden, Pi-hole, n8n, Open WebUI, Hermes Agent, Actual Budget y ntfy; Forgejo está en diagnóstico de disponibilidad."
     },
     role: { en: "Infrastructure design, virtualization, deployment and operations", es: "Diseño de infraestructura, virtualización, despliegue y operaciones" },
     tags: ["Proxmox VE", "Docker", "Linux", "Networking", "NFS"],
-    stack: ["Proxmox VE", "Docker", "Linux", "NFS", "Uptime Kuma", "Tailscale"],
+    stack: ["Proxmox VE", "Docker", "Linux", "NFS", "Uptime Kuma", "Tailscale", "Homepage"],
     accent: "cyan",
   },
   {
@@ -232,19 +237,19 @@ const projectEntries: Project[] = [
     },
     status: { en: "Featured Project", es: "Proyecto destacado" },
     description: {
-      en: "A business calculator for estimating and organizing import costs with structured inputs, clear totals, and decision-ready output.",
-      es: "Una calculadora de negocio para estimar y organizar costos de importacion con entradas estructuradas, totales claros y resultados utiles para decidir."
+      en: "An import cost platform for personal shoppers and businesses, with product entry by link, image or manual data, direct shipping and courier comparisons, and structured business import workflows.",
+      es: "Una plataforma de costos de importación para compradores personales y empresas, con entrada por enlace, imagen o datos manuales, comparación de envío directo y courier, y flujos de importación empresarial."
     },
     impact: {
-      en: "Makes a messy operational calculation feel guided, auditable, and easier to reuse.",
-      es: "Hace que un calculo operativo complejo se sienta guiado, auditable y facil de reutilizar."
+      en: "Supports guided import estimates without inventing missing costs, along with structured orders and cost calculation for businesses.",
+      es: "Facilita cotizaciones de importación guiadas sin inventar costos faltantes, junto con órdenes estructuradas y cálculos de costos para empresas."
     },
     role: { en: "Workflow design, calculation logic, full-stack implementation", es: "Diseno de flujo, logica de calculo, implementacion full-stack" },
     tags: ["Business Tool", "Finance", "Logistics"],
     stack: ["ASP.NET Core", "C#", "MVC", "Forms", "Validation"],
     accent: "magenta",
     github: "https://github.com/Johanvasquezdev/ImportCost-Pro",
-    demo: "https://importcost-web-production.up.railway.app/"
+    demo: "https://importcost.johanvasquez.dev/"
   },
   {
     name: "Real Estate App",
