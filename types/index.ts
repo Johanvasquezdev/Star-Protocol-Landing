@@ -30,6 +30,7 @@ export type Project = {
   github?: string;
   demo?: string;
   download?: string;
+  evidenceNote?: Localized;
 };
 
 export type TimelineItem = {

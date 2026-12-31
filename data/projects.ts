@@ -62,12 +62,218 @@ const projectMedia: Record<string, Pick<Project, "logo" | "gallery">> = {
   "Real Estate App": {
     logo: { src: "/images/projects/realestate-logo.png", alt: { en: "RealEstate application mark", es: "Icono de RealEstate" } },
     gallery: [
+      { src: "/images/projects/realestate-public-home.png", alt: { en: "Public Railway demo • fictional listings", es: "Demo pública en Railway • anuncios ficticios" } },
       { src: "/images/projects/realestate-catalog-full.jpg", alt: { en: "Property catalogue · local demo listings", es: "Catálogo de propiedades · datos ficticios locales" } },
       { src: "/images/projects/realestate-home.jpg", alt: { en: "Actual Razor application homepage · local demo", es: "Página principal real de la aplicación Razor · demo local" } }
     ]
   }
 };
 const projectEntries: Project[] = [
+{
+  "name": "IT Support Toolkit",
+  "type": {
+    "en": "IT Operations / Desktop Workstation",
+    "es": "Operaciones IT / Aplicación de escritorio"
+  },
+  "status": {
+    "en": "Local application • private repository",
+    "es": "Aplicación local • repositorio privado"
+  },
+  "description": {
+    "en": "A local-first desktop operations console that combines network diagnostics, Windows system and security inventory, guided troubleshooting, and a searchable learning academy.",
+    "es": "Consola de operaciones de escritorio local que reúne diagnóstico de red, inventario de sistema y seguridad de Windows, resolución guiada de problemas y una academia consultable."
+  },
+  "impact": {
+    "en": "Typed, allowlisted diagnostics, explicit safety boundaries, redacted local reports, and documented workflows. Browser preview built and 13 frontend tests passed.",
+    "es": "Diagnósticos tipados y permitidos, límites de seguridad explícitos, reportes locales anonimizados y flujos documentados. Vista web compilada y 13 pruebas frontend superadas."
+  },
+  "role": {
+    "en": "Architecture · desktop tooling · QA",
+    "es": "Arquitectura · herramientas de escritorio · QA"
+  },
+  "tags": [
+    "IT Operations",
+    "Endpoint diagnostics",
+    "Tauri",
+    "React"
+  ],
+  "stack": [
+    "Rust",
+    "Tauri",
+    "React",
+    "TypeScript",
+    "SQLite"
+  ],
+  "accent": "cyan",
+  "logo": {
+    "src": "/images/projects/toolkit-logo.png",
+    "alt": {
+      "en": "IT Support Toolkit application icon",
+      "es": "Icono de IT Support Toolkit"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/projects/toolkit-tools.png",
+      "alt": {
+        "en": "Actual browser preview • local SHA-256 with synthetic input",
+        "es": "Vista web real • SHA-256 local con datos ficticios"
+      }
+    },
+    {
+      "src": "/images/projects/toolkit-academy.png",
+      "alt": {
+        "en": "Actual browser preview • troubleshooting academy",
+        "es": "Vista web real • academia de diagnóstico"
+      }
+    }
+  ]
+},
+{
+  "name": "Monte Carlo Simulation",
+  "type": {
+    "en": "High-performance Computing / Simulation",
+    "es": "Cómputo de alto rendimiento / Simulación"
+  },
+  "status": {
+    "en": "Academic project • benchmark verified",
+    "es": "Proyecto académico • benchmark verificado"
+  },
+  "description": {
+    "en": "C++17 implementation of a synthetic stochastic SIR grid, comparing sequential execution with OpenMP row decomposition, shared deterministic random draws and parallel reductions over one million cells for 365 days.",
+    "es": "Implementación C++17 de una grilla SIR estocástica sintética, comparando ejecución secuencial con descomposición por filas OpenMP, sorteos deterministas compartidos y reducciones paralelas de un millón de celdas durante 365 días."
+  },
+  "impact": {
+    "en": "Measured 3.91× speed-up with eight OpenMP threads against one-thread OpenMP (median 0.1765 s vs 0.6898 s). Daily CSVs match exactly; nine validation scenarios rerun successfully.",
+    "es": "Aceleración medida de 3,91× con ocho hilos OpenMP respecto a un hilo OpenMP (medianas 0,1765 s frente a 0,6898 s). CSV diarios idénticos; nueve escenarios de validación superados de nuevo."
+  },
+  "role": {
+    "en": "Parallel algorithm · experiment design · validation",
+    "es": "Algoritmo paralelo · diseño experimental · validación"
+  },
+  "tags": [
+    "Monte Carlo",
+    "OpenMP",
+    "SIR",
+    "Performance"
+  ],
+  "stack": [
+    "C++17",
+    "OpenMP",
+    "Python",
+    "GNU Make"
+  ],
+  "accent": "violet",
+  "gallery": [
+    {
+      "src": "/images/projects/montecarlo-speedup.png",
+      "alt": {
+        "en": "Original measured strong-scaling chart • synthetic 1M-cell SIR workload",
+        "es": "Gráfica original de escalado fuerte medido • SIR sintético de un millón de celdas"
+      }
+    }
+  ]
+},
+{
+  "name": "SmartFlow — QA Case Study",
+  "type": {
+    "en": "Software Quality / Team project",
+    "es": "Calidad de software / Proyecto de equipo"
+  },
+  "status": {
+    "en": "Academic QA case study",
+    "es": "Caso de estudio académico de QA"
+  },
+  "description": {
+    "en": "Quality assurance contribution to a team-built student services and appointment application. The work covered authentication, role-based access, frontend-to-API integration, and representative service workflows.",
+    "es": "Contribución de aseguramiento de calidad a una aplicación de equipo para trámites y citas estudiantiles. El trabajo abarcó autenticación, acceso por roles, integración frontend–API y flujos representativos de servicio."
+  },
+  "impact": {
+    "en": "Designed and executed synthetic test scenarios for concurrent booking, availability, rescheduling and cancellation, document validation and notifications. Recorded evidence and follow-up checks without exposing team records.",
+    "es": "Diseñó y ejecutó escenarios de prueba sintéticos de concurrencia en reservas, disponibilidad, reprogramación y cancelación, validación documental y notificaciones. Documentó evidencias y verificaciones de seguimiento sin exponer datos del equipo."
+  },
+  "role": {
+    "en": "QA Engineer · test design · API / E2E verification",
+    "es": "QA Engineer · diseño de pruebas · verificación API / E2E"
+  },
+  "tags": [
+    "Quality Assurance",
+    "API testing",
+    "RBAC",
+    "Concurrency"
+  ],
+  "stack": [
+    "API testing",
+    "E2E flows",
+    "Test plans",
+    "Jira"
+  ],
+  "accent": "magenta",
+  "evidenceNote": {
+    "en": "Team evidence kept private",
+    "es": "Evidencias del equipo reservadas"
+  }
+},
+{
+  "name": "Data Structures Lab",
+  "type": {
+    "en": "Computer Science / Fundamental Algorithms",
+    "es": "Ciencias de la computación / Algoritmos fundamentales"
+  },
+  "status": {
+    "en": "Portfolio lab • unit-tested",
+    "es": "Laboratorio de portafolio • pruebas unitarias"
+  },
+  "description": {
+    "en": "A new educational Python CLI showcasing ten implementations: linked lists, a stack, queue, trie, min-heap, AVL tree, graph, LRU cache, Bloom filter and merge sort. Includes interactive examples and a verification runner.",
+    "es": "Nuevo CLI educativo en Python con diez implementaciones: listas enlazadas, pila, cola, trie, montículo mínimo, árbol AVL, grafo, caché LRU, filtro Bloom y merge sort. Incluye ejemplos interactivos y ejecución de verificaciones."
+  },
+  "impact": {
+    "en": "Eleven unittest methods covering 22 supplied cases passed; synthetic CLI output documents behavior rather than implying a deployed service.",
+    "es": "Once métodos unittest que abarcan 22 casos proporcionados superados; las salidas sintéticas del CLI documentan el comportamiento sin presentarlo como servicio desplegado."
+  },
+  "role": {
+    "en": "Implementation · algorithm verification · documentation",
+    "es": "Implementación · verificación de algoritmos · documentación"
+  },
+  "tags": [
+    "Data Structures",
+    "Algorithms",
+    "Python",
+    "Testing"
+  ],
+  "stack": [
+    "Python",
+    "unittest",
+    "CLI"
+  ],
+  "accent": "cyan",
+  "gallery": [
+    {
+      "src": "/images/projects/datastructures-menu.png",
+      "alt": {
+        "en": "Actual CLI menu • local educational lab",
+        "es": "Menú CLI real • laboratorio educativo local"
+      }
+    },
+    {
+      "src": "/images/projects/datastructures-verification.png",
+      "alt": {
+        "en": "Verification results • local synthetic examples",
+        "es": "Resultados de verificación • ejemplos ficticios locales"
+      }
+    },
+    {
+      "src": "/images/projects/datastructures-graph.png",
+      "alt": {
+        "en": "Graph demonstration • local synthetic example",
+        "es": "Demostración de grafo • ejemplo ficticio local"
+      }
+    }
+  ],
+  "github": "https://github.com/Johanvasquezdev/DataStructures-Lab"
+},
+
   {
     name: "Armelis",
     type: { en: "Cybersecurity / Application Security Intelligence", es: "Ciberseguridad / Inteligencia de seguridad de aplicaciones" },
@@ -280,28 +486,44 @@ const projectEntries: Project[] = [
     accent: "cyan",
     github: "https://github.com/Johanvasquezdev/LinkUpPro"
   },
-  {
-    name: "Real Estate App",
-    type: {
-      en: "Enterprise / Real Estate Management System",
-      es: "Empresarial / Sistema de Gestión Inmobiliaria"
-    },
-    status: { en: "Featured Project", es: "Proyecto destacado" },
-    description: {
-      en: "A robust, enterprise-level Real Estate Management System built with .NET 9 and Clean Architecture for property listings, favorites, and offers.",
-      es: "Un robusto sistema empresarial de gestión inmobiliaria construido con .NET 9 y Clean Architecture para listados de propiedades, favoritos y ofertas."
-    },
-    impact: {
-      en: "Separates core domain from infrastructure, providing a scalable MVC WebApp and a secure RESTful Web API ready for Docker deployment.",
-      es: "Separa el dominio de la infraestructura, proveyendo una WebApp MVC escalable y una API RESTful segura lista para contenedores Docker."
-    },
-    role: { en: "Backend Architecture, Domain Modeling, Auth", es: "Arquitectura Backend, Modelado de Dominio, Autenticación" },
-    tags: ["Real Estate", ".NET 9", "Clean Architecture", "C#"],
-    stack: [".NET 9", "EF Core", "SQL Server", "Docker"],
-    accent: "violet",
-    github: "https://github.com/Johanvasquezdev/RealStateApp",
-
-  }
+{
+  "name": "Real Estate App",
+  "type": {
+    "en": "Enterprise / Real Estate Management System",
+    "es": "Empresarial / Sistema de Gestión Inmobiliaria"
+  },
+  "status": {
+    "en": "Public portfolio demo • synthetic listings",
+    "es": "Demo pública de portafolio • anuncios ficticios"
+  },
+  "description": {
+    "en": "A real estate management system built with .NET 10 LTS and Clean Architecture, including property browsing and authenticated client, agent and administrator workflows.",
+    "es": "Sistema de gestión inmobiliaria construido con .NET 10 LTS y Clean Architecture, con catálogo de propiedades y flujos autenticados para clientes, agentes y administradores."
+  },
+  "impact": {
+    "en": "Separates domain, application and infrastructure layers across an MVC web app and REST API. The public Railway demo uses fictional listings and disables public registration.",
+    "es": "Separa dominio, aplicación e infraestructura entre una aplicación web MVC y una API REST. La demo pública en Railway usa anuncios ficticios y deshabilita el registro público."
+  },
+  "role": {
+    "en": "Backend architecture, domain modeling, auth",
+    "es": "Arquitectura backend, modelado de dominio, autenticación"
+  },
+  "tags": [
+    "Real Estate",
+    ".NET 10",
+    "Clean Architecture",
+    "C#"
+  ],
+  "stack": [
+    ".NET 10",
+    "EF Core",
+    "PostgreSQL",
+    "Docker"
+  ],
+  "accent": "violet",
+  "github": "https://github.com/Johanvasquezdev/RealStateApp",
+  "demo": "https://realestate-portfolio-production-0a5178b9.up.railway.app"
+}
 ];
 
 export const featuredProjects: Project[] = projectEntries.map(project => ({ ...project, ...projectMedia[project.name] }));

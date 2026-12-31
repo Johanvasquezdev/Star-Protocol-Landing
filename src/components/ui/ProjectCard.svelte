@@ -131,7 +131,7 @@
       <a class="secondary" href={project.github} target="_blank" rel="noreferrer"><Github size={16}/> GitHub <ArrowUpRight size={14}/></a>
     {/if}
     {#if !current}
-      <span class="pending">{isEs ? 'Capturas pendientes' : 'Screenshots pending'}</span>
+      <span class="pending">{project.evidenceNote?.[locale] ?? (isEs ? 'Capturas pendientes' : 'Screenshots pending')}</span>
     {/if}
   </footer>
 </article>
