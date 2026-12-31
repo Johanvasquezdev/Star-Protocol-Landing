@@ -16,8 +16,59 @@
   function move(delta: number) {
     if (gallery.length) active = (active + delta + gallery.length) % gallery.length;
   }
+  // Measure the stationary shell, not the rotating card, to avoid edge jitter.
+  // Pointer input only; links and gallery controls retain their native behavior.
+  function tiltCard(node: HTMLElement) {
+    const motion = window.matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+    let frame = 0;
+    let pointerX = 0;
+    let pointerY = 0;
+
+    function reset() {
+      if (frame) cancelAnimationFrame(frame);
+      frame = 0;
+      node.classList.remove('is-tilting');
+      node.style.removeProperty('--tilt-x');
+      node.style.removeProperty('--tilt-y');
+    }
+
+    function update() {
+      frame = 0;
+      if (!motion.matches) return reset();
+      const rect = node.getBoundingClientRect();
+      if (!rect.width || !rect.height) return reset();
+      const clamp = (value: number) => Math.max(-1, Math.min(1, value));
+      const x = clamp(((pointerX - rect.left) / rect.width) * 2 - 1);
+      const y = clamp(((pointerY - rect.top) / rect.height) * 2 - 1);
+      node.style.setProperty('--tilt-x', `${-y * 4.5}deg`);
+      node.style.setProperty('--tilt-y', `${x * 4.5}deg`);
+      node.classList.add('is-tilting');
+    }
+
+    function movePointer(event: PointerEvent) {
+      if (!motion.matches || event.pointerType !== 'mouse') return;
+      pointerX = event.clientX;
+      pointerY = event.clientY;
+      if (!frame) frame = requestAnimationFrame(update);
+    }
+
+    node.addEventListener('pointermove', movePointer, { passive: true });
+    node.addEventListener('pointerleave', reset);
+    node.addEventListener('pointercancel', reset);
+    motion.addEventListener('change', reset);
+    window.addEventListener('blur', reset);
+    return { destroy() {
+      reset();
+      node.removeEventListener('pointermove', movePointer);
+      node.removeEventListener('pointerleave', reset);
+      node.removeEventListener('pointercancel', reset);
+      motion.removeEventListener('change', reset);
+      window.removeEventListener('blur', reset);
+    }};
+  }
 </script>
 
+<div class="tilt-shell" use:tiltCard>
 <article class:featured class="project-card">
   <header>
     <div class="project-brand">
@@ -84,8 +135,26 @@
     {/if}
   </footer>
 </article>
+</div>
 
 <style>
+  .tilt-shell { position:relative;min-width:0;height:100%; }
+  @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+    .tilt-shell .project-card {
+      transform:perspective(1200px) rotateX(0deg) rotateY(0deg) scale(1);
+      transform-origin:center;
+      transition:transform .24s ease-out,border-color .24s ease,box-shadow .24s ease;
+    }
+    .tilt-shell:global(.is-tilting) { z-index:2; }
+    .tilt-shell:global(.is-tilting) .project-card {
+      transform:perspective(1200px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)) scale(1.008);
+      transition:transform .10s ease-out,border-color .24s ease,box-shadow .24s ease;
+      border-color:#4b879e;
+      box-shadow:0 15px 36px #0005;
+      will-change:transform;
+    }
+  }
+
   .project-card { display:flex; flex-direction:column; gap:14px; height:100%; min-width:0; padding:24px; border:1px solid #203a49; border-radius:18px; background:linear-gradient(135deg,rgba(9,25,39,.94),rgba(4,10,19,.94)); box-shadow:0 10px 32px #0003; }
   .project-card.featured { border-color:#28627c; padding:28px; gap:16px; background:linear-gradient(145deg,rgba(7,34,51,.95),rgba(5,12,23,.97) 58%); }
   header { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; }
