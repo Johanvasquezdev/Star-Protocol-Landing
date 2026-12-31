@@ -31,7 +31,13 @@ const projectMedia: Record<string, Pick<Project, "logo" | "gallery">> = {
     { src: "/images/projects/etl-architecture.png", alt: { en: "Data warehouse architecture from documentation", es: "Arquitectura del data warehouse, documentación original" } },
     { src: "/images/projects/etl-flow.png", alt: { en: "ETL processing flow from documentation", es: "Flujo ETL, documentación original" } }
   ] },
-  "Méridas": { logo: { src: "/images/projects/meridas-logo.svg", alt: { en: "Méridas logo", es: "Logo de Méridas" } } },
+  "Méridas": { logo: { src: "/images/projects/meridas-icon.svg", alt: { en: "Original Méridas mark", es: "Marca original de Méridas" } }, gallery: [
+    { src: "/images/projects/meridas-local-preview.png", alt: { en: "Actual local dashboard — synthetic session and documents", es: "Panel local real — sesión y documentos ficticios" } },
+    { src: "/images/projects/meridas-local-home.png", alt: { en: "Actual local product homepage — illustrative example", es: "Página local real del producto — ejemplo ilustrativo" } }
+  ] },
+  "SmartFlow — QA Case Study": { logo: { src: "/images/projects/smartflow-logo.svg", alt: { en: "Original SmartFlow application mark", es: "Marca original de SmartFlow" } }, gallery: [
+    { src: "/images/projects/smartflow-local-preview.png", alt: { en: "Actual student dashboard — isolated synthetic QA fixture", es: "Panel real del estudiante — datos ficticios de QA en entorno aislado" } }
+  ] },
   "Proxmox Homelab": { gallery: [
     { src: "/images/projects/proxmox-homepage-current.png", alt: { en: "Actual Homepage service catalog · Forgejo monitoring reported HTTP 500 at capture", es: "Catálogo real de servicios en Homepage · el monitor de Forgejo informó HTTP 500 al capturar" } },
     { src: "/images/projects/proxmox-datacenter.png", alt: { en: "Actual Proxmox datacenter with three running virtual machines", es: "Datacenter Proxmox real con tres máquinas virtuales activas" } },
@@ -52,6 +58,7 @@ const projectMedia: Record<string, Pick<Project, "logo" | "gallery">> = {
     ]
   },
   "LinkUp Pro": {
+    logo: { src: "/images/projects/linkup-interface-mark.png", alt: { en: "Original brand mark captured from the LinkUp Pro interface", es: "Marca original capturada de la interfaz de LinkUp Pro" } },
     gallery: [
       { src: "/images/projects/linkup-feed-demo.jpg", alt: { en: "Authenticated feed — actual local app, synthetic portfolio data", es: "Feed autenticado — sistema local real, datos ficticios" } },
       { src: "/images/projects/linkup-friends-demo.jpg", alt: { en: "Friendship and friends’ posts — local read-only demo", es: "Amistades y publicaciones — demostración local de solo lectura" } },

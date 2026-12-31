@@ -42,8 +42,9 @@
       <div class="organization-grid">
         <article class="organization-card">
           <p class="organization-label">{locale === 'es' ? 'PROYECTO PARA CLIENTE · DISEÑO WEB' : 'CLIENT PROJECT · WEB DESIGN'}</p>
-          <h4>Múltiplo JP</h4>
+          <div class="organization-brand"><img src="/images/projects/multiplo-logo.png" alt="Múltiplo JP" class="organization-logo logo-light" width="84" height="52" loading="lazy" /><h4>Múltiplo JP</h4></div>
           <p>{locale === 'es' ? 'Rediseño de presencia web para una empresa de parqueos automatizados, con navegación revisada, páginas de sistemas y galería de proyectos. Prototipo web y tema de WordPress trabajados según las revisiones del cliente.' : 'Website redesign for an automated parking company, with revised navigation, system pages and a project gallery. Web prototype and WordPress theme work informed by client feedback.'}</p>
+          <figure class="organization-media"><a href="/images/projects/multiplo-local-preview.png" target="_blank" rel="noreferrer"><img src="/images/projects/multiplo-local-preview.png" alt={locale === 'es' ? 'Página principal del rediseño de Múltiplo JP' : 'Homepage of the Múltiplo JP redesign'} width="1440" height="1000" loading="lazy" /></a><figcaption>{locale === 'es' ? 'Captura real de la versión local publicada como prototipo web.' : 'Actual screenshot of the local web prototype build.'}</figcaption></figure>
           <a href="https://multiplojps.pages.dev/" target="_blank" rel="noreferrer">{locale === 'es' ? 'Ver sitio web ↗' : 'View website ↗'}</a>
         </article>
         <article class="organization-card">
@@ -51,20 +52,22 @@
           <h4>Blue Hawk Technologies</h4>
           <p>{locale === 'es' ? 'Experiencia profesional en soporte técnico, help desk y desarrollo de software. Sistemas corporativos relacionados con operaciones de IT y gestión de activos.' : 'Professional experience in IT support, help desk and software development. Corporate systems related to IT operations and asset management.'}</p>
           <div class="organization-system">
-            <h5>Blue Hawk Ops</h5>
+            <div class="organization-brand"><img src="/images/projects/bluehawk-ops-logo.svg" alt="Blue Hawk Ops" class="system-logo" width="48" height="48" loading="lazy" /><h5>Blue Hawk Ops</h5></div>
             <p>{locale === 'es' ? 'Consola NOC de observabilidad, telemetría y reconciliación de infraestructura.' : 'NOC console for observability, telemetry and infrastructure reconciliation.'}</p>
             <div class="org-links">
               <a href="https://ops.bluehawktech.com" target="_blank" rel="noreferrer">{locale === 'es' ? 'Portal corporativo ↗' : 'Corporate portal ↗'}</a>
               <a href="https://github.com/johanBlueHawk/BlueHawk-Ops" target="_blank" rel="noreferrer">GitHub ↗</a>
             </div>
+            <figure class="organization-media"><a href="/images/projects/ops-local-preview.png" target="_blank" rel="noreferrer"><img src="/images/projects/ops-local-preview.png" alt={locale === 'es' ? 'Consola real de Blue Hawk Ops con laboratorio ficticio' : 'Actual Blue Hawk Ops console with fictional lab data'} width="1440" height="1000" loading="lazy" /></a><figcaption>{locale === 'es' ? 'Interfaz local real · datos sintéticos, sin conexión a clientes.' : 'Actual local interface · synthetic data, no client connection.'}</figcaption></figure>
           </div>
           <div class="organization-system">
-            <h5>BlueHawk Inventory</h5>
+            <div class="organization-brand"><img src="/images/projects/bluehawk-inventory-logo.png" alt="Blue Hawk Technologies" class="organization-logo logo-light" width="84" height="48" loading="lazy" /><h5>BlueHawk Inventory</h5></div>
             <p>{locale === 'es' ? 'Plataforma de registro, auditoría, etiquetado QR y trazabilidad de activos tecnológicos.' : 'Technology asset registration, auditing, QR labeling and traceability platform.'}</p>
             <div class="org-links">
               <a href="https://inventory.bluehawktech.com" target="_blank" rel="noreferrer">{locale === 'es' ? 'Portal corporativo ↗' : 'Corporate portal ↗'}</a>
               <a href="https://github.com/johanBlueHawk/bluehawk-inventory" target="_blank" rel="noreferrer">GitHub ↗</a>
             </div>
+            <figure class="organization-media"><a href="/images/projects/inventory-local-preview.png" target="_blank" rel="noreferrer"><img src="/images/projects/inventory-local-preview.png" alt={locale === 'es' ? 'Panel real de inventario con activos de prueba' : 'Actual inventory dashboard with fictional test assets'} width="1440" height="1000" loading="lazy" /></a><figcaption>{locale === 'es' ? 'Interfaz local real · activos ficticios y auditoría de prueba.' : 'Actual local interface · fictional assets and sample audit activity.'}</figcaption></figure>
           </div>
           <p class="organization-note">{locale === 'es' ? 'Los portales pueden requerir acceso autorizado. No se muestran datos internos de clientes.' : 'Portals may require authorized access. Internal and client data are not shown.'}</p>
         </article>
@@ -94,6 +97,14 @@
   .organization-card h4 {font-size:1.4rem;line-height:1.2;font-weight:680;color:#fff;margin:9px 0 13px}
   .organization-label {font:650 10px/1.5 "Outfit",sans-serif;text-transform:uppercase;letter-spacing:.11em;color:#75d4f2;margin:0}
   .organization-card p:not(.organization-label) {font-size:14px;line-height:1.65;color:#d4e4ee;margin:0}
+  .organization-brand {display:flex;gap:13px;align-items:center;margin:10px 0 13px}
+  .organization-brand h4,.organization-brand h5 {margin:0}
+  .organization-logo,.system-logo {display:block;object-fit:contain;flex:none;border-radius:8px;padding:5px;background:#0c1a2a;border:1px solid #5b7487}
+  .logo-light {background:#f4f8fa}
+  .organization-media {margin:14px 0 3px}
+  .organization-media a {display:block;min-height:0;margin:0;border:1px solid #315168;border-radius:9px;overflow:hidden;background:#050a11}
+  .organization-media img {display:block;width:100%;height:auto;aspect-ratio:36/25;object-fit:contain}
+  .organization-media figcaption {color:#a8c0cf;font-size:11px;line-height:1.45;margin-top:7px}
   .organization-system {padding-top:14px;margin-top:14px;border-top:1px solid #29495b}
   .organization-system h5 {color:#fff;font-size:1rem;font-weight:650;margin:0 0 5px}
   .org-links {display:flex;gap:15px;flex-wrap:wrap}
