@@ -12,6 +12,7 @@
   
   let visible = false;
 
+  // Brand SVGs are served locally: Devicon v2.16.0, Simple Icons, and the official TanStack/Neon repositories.
   const categories = [
     {
       id: "frontend",
@@ -19,11 +20,13 @@
       color: "text-cyan-400",
       border: "hover:border-cyan-500/30",
       items: [
-        { name: "TypeScript", dot: "bg-blue-500", logo: "https://cdn.simpleicons.org/typescript/3178C6" },
-        { name: "React", dot: "bg-cyan-400", logo: "https://cdn.simpleicons.org/react/61DAFB" },
-        { name: "Next.js", dot: "bg-white", logo: "https://cdn.simpleicons.org/nextdotjs/ffffff" },
+        { name: "TypeScript", dot: "bg-blue-500", logo: "/images/tech/typescript.svg" },
+        { name: "React", dot: "bg-cyan-400", logo: "/images/tech/react.svg" },
+        { name: "Next.js", dot: "bg-white", logo: "/images/tech/nextdotjs.svg" },
+        { name: "Angular", dot: "bg-pink-500", logo: "/images/tech/angular.svg" },
+        { name: "TanStack Start", dot: "bg-white", logo: "/images/tech/tanstack.svg" },
         { name: "Svelte", dot: "bg-orange-500", logo: "/images/tech/svelte.png" },
-        { name: "Tailwind CSS", dot: "bg-cyan-500", logo: "https://cdn.simpleicons.org/tailwindcss/06B6D4" }
+        { name: "Tailwind CSS", dot: "bg-cyan-500", logo: "/images/tech/tailwindcss.svg" }
       ]
     },
     {
@@ -32,11 +35,13 @@
       color: "text-emerald-400",
       border: "hover:border-emerald-500/30",
       items: [
-        { name: "C#", dot: "bg-green-600", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" },
-        { name: ".NET", dot: "bg-violet-600", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dot-net/dot-net-original.svg" },
-        { name: "Spring Boot", dot: "bg-green-500", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" },
-        { name: "Node.js", dot: "bg-green-500", logo: "https://cdn.simpleicons.org/nodedotjs/339933" },
-        { name: "REST APIs", dot: "bg-pink-500", logo: "https://cdn.simpleicons.org/postman/FF6C37" }
+        { name: "C#", dot: "bg-green-600", logo: "/images/tech/csharp-original.svg" },
+        { name: ".NET", dot: "bg-violet-600", logo: "/images/tech/dot-net-original.svg" },
+        { name: "Spring Boot", dot: "bg-green-500", logo: "/images/tech/spring-original.svg" },
+        { name: "Node.js", dot: "bg-green-500", logo: "/images/tech/nodedotjs.svg" },
+        { name: "Go", dot: "bg-cyan-500", logo: "/images/tech/go.svg" },
+        { name: "FastAPI", dot: "bg-emerald-500", logo: "/images/tech/fastapi.svg" },
+        { name: "REST APIs", dot: "bg-pink-500", logo: "/images/tech/postman.svg" }
       ]
     },
     {
@@ -45,13 +50,14 @@
       color: "text-violet-400",
       border: "hover:border-violet-500/30",
       items: [
-        { name: "SQL Server", dot: "bg-red-500", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" },
-        { name: "PostgreSQL", dot: "bg-blue-400", logo: "https://cdn.simpleicons.org/postgresql/4169E1" },
-        { name: "MySQL", dot: "bg-blue-400", logo: "https://cdn.simpleicons.org/mysql/4479A1" },
-        { name: "Firebase", dot: "bg-amber-400", logo: "https://cdn.simpleicons.org/firebase/FFCA28" },
-        { name: "Supabase", dot: "bg-emerald-400", logo: "https://cdn.simpleicons.org/supabase/3ECF8E" },
-        { name: "EF Core", dot: "bg-violet-500", logo: "https://cdn.simpleicons.org/dotnet/512BD4" },
-        { name: "Sequelize", dot: "bg-sky-400", logo: "https://cdn.simpleicons.org/sequelize/52B0E7" }
+        { name: "SQL Server", dot: "bg-red-500", logo: "/images/tech/microsoftsqlserver-plain.svg" },
+        { name: "PostgreSQL", dot: "bg-blue-400", logo: "/images/tech/postgresql.svg" },
+        { name: "MySQL", dot: "bg-blue-400", logo: "/images/tech/mysql.svg" },
+        { name: "Neon", dot: "bg-emerald-400", logo: "/images/tech/neon.svg" },
+        { name: "EF Core", dot: "bg-violet-500", logo: "/images/tech/dotnet.svg" },
+        { name: "Sequelize", dot: "bg-sky-400", logo: "/images/tech/sequelize.svg" },
+        { name: "Prisma", dot: "bg-white", logo: "/images/tech/prisma.svg" },
+        { name: "SQLAlchemy", dot: "bg-slate-300", logo: "/images/tech/sqlalchemy.svg" }
       ]
     },
     {
@@ -63,7 +69,9 @@
         { name: "Azure", dot: "bg-blue-600", logo: "/images/tech/azure.png" },
         { name: "AWS", dot: "bg-orange-400", logo: "/images/tech/aws2.png" },
         { name: "Docker", dot: "bg-blue-500", logo: "/images/tech/docker.png" },
-        { name: "Git & GitHub", dot: "bg-white", logo: "/images/tech/git.png" }
+        { name: "Git & GitHub", dot: "bg-white", logo: "/images/tech/git.png" },
+        { name: "Terraform", dot: "bg-violet-500", logo: "/images/tech/terraform.svg" },
+        { name: "n8n", dot: "bg-pink-500", logo: "/images/tech/n8n.svg" }
       ]
     }
   ];
@@ -81,7 +89,7 @@
           <h3 class="text-xs font-bold tracking-widest uppercase text-white/40 mb-2">{t.techStackLabel}</h3>
           <h2 class="text-3xl md:text-5xl font-bold text-white mb-6 display-type" style="text-transform: uppercase;">{t.techTitle}</h2>
           <p class="text-white/60 text-sm md:text-base max-w-2xl leading-relaxed" style="font-family: 'Outfit', sans-serif;">
-            {locale === 'en' ? 'I also integrate agentic AI tools like Claude Code, Cursor, and Supabase into my workflow to accelerate development and focus on architecture.' : 'También integro herramientas de IA agéntica como Claude Code, Cursor y Supabase en mi flujo de trabajo para acelerar el desarrollo y enfocarme en la arquitectura.'}
+            {locale === 'en' ? 'I also integrate agentic AI tools like Claude Code and Cursor, alongside n8n automation, into my workflow to accelerate development and focus on architecture.' : 'También integro herramientas de IA agéntica como Claude Code y Cursor, junto con automatizaciones de n8n, en mi flujo de trabajo para acelerar el desarrollo y enfocarme en la arquitectura.'}
           </p>
         </div>
 
@@ -103,7 +111,7 @@
                 {#each category.items as item}
                   <div class="flex items-center gap-3 p-2 -mx-2 rounded-lg hover:bg-white/5 transition-colors">
                     {#if item.logo}
-                      <div class="w-5 h-5 flex items-center justify-center opacity-80 group-hover:opacity-100 transition-opacity">
+                      <div class="w-5 h-5 shrink-0 flex items-center justify-center opacity-80 group-hover:opacity-100 transition-opacity">
                         <img src={item.logo} alt="" aria-hidden="true" loading="lazy" decoding="async" class="max-w-full max-h-full object-contain" />
                       </div>
                     {:else}

@@ -24,9 +24,14 @@ export type Project = {
   tags: string[];
   stack?: string[];
   image?: MediaAsset;
+  logo?: MediaAsset;
+  gallery?: MediaAsset[];
   accent?: "cyan" | "violet" | "magenta";
   github?: string;
   demo?: string;
+  demoLabel?: Localized;
+  download?: string;
+  evidenceNote?: Localized;
 };
 
 export type TimelineItem = {
