@@ -448,7 +448,9 @@ const projectEntries: Project[] = [
     tags: ["AI", "RAG", "Support"],
     stack: ["Next.js", "NestJS", "PostgreSQL", "Pinecone", "Cohere"],
     accent: "violet",
-    github: "https://github.com/Johanvasquezdev/Meridas-Assistant"
+    github: "https://github.com/Johanvasquezdev/Meridas-Assistant",
+    demo: "https://meridas.johanvasquez.dev",
+    demoLabel: { en: "Visit website", es: "Ver sitio web" }
   },
   {
     name: "ImportCost Pro",

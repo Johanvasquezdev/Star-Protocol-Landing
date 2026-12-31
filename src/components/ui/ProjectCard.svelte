@@ -122,7 +122,7 @@
   </ul>
   <footer>
     {#if project.demo}
-      <a class="primary" href={project.demo} target="_blank" rel="noreferrer">{isEs ? 'Ver sistema' : 'Live demo'} <ArrowUpRight size={16}/></a>
+      <a class="primary" href={project.demo} target="_blank" rel="noreferrer">{project.demoLabel?.[locale] ?? (isEs ? 'Ver sistema' : 'Live demo')} <ArrowUpRight size={16}/></a>
     {/if}
     {#if project.download}
       <a class="primary" href={project.download} target="_blank" rel="noreferrer">{isEs ? 'Descargar Windows' : 'Download for Windows'} <ArrowUpRight size={16}/></a>
