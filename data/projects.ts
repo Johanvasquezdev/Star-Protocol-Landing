@@ -51,6 +51,14 @@ const projectMedia: Record<string, Pick<Project, "logo" | "gallery">> = {
       { src: "/images/projects/aeris-home-legacy.jpg", alt: { en: "Application homepage · local demo", es: "Página principal · demo local" } }
     ]
   },
+  "LinkUp Pro": {
+    gallery: [
+      { src: "/images/projects/linkup-feed-demo.jpg", alt: { en: "Authenticated feed — actual local app, synthetic portfolio data", es: "Feed autenticado — sistema local real, datos ficticios" } },
+      { src: "/images/projects/linkup-friends-demo.jpg", alt: { en: "Friendship and friends’ posts — local read-only demo", es: "Amistades y publicaciones — demostración local de solo lectura" } },
+      { src: "/images/projects/linkup-battleship-demo.jpg", alt: { en: "Battleship match history — synthetic fixture", es: "Historial de partidas de Battleship — ejemplo sintético" } },
+      { src: "/images/projects/linkup-login-demo.jpg", alt: { en: "Portfolio guest access — actual local sign-in screen", es: "Acceso de invitado — pantalla real de inicio de sesión local" } }
+    ]
+  },
   "Real Estate App": {
     logo: { src: "/images/projects/realestate-logo.png", alt: { en: "RealEstate application mark", es: "Icono de RealEstate" } },
     gallery: [
@@ -250,6 +258,27 @@ const projectEntries: Project[] = [
     accent: "magenta",
     github: "https://github.com/Johanvasquezdev/ImportCost-Pro",
     demo: "https://importcost.johanvasquez.dev/"
+  },
+  {
+    name: "LinkUp Pro",
+    type: { en: "Full-stack / Social Platform", es: "Full-stack / Plataforma social" },
+    status: { en: "Academic team project · Local preview", es: "Proyecto académico en equipo · Vista local" },
+    description: {
+      en: "A social platform with user profiles, friend requests, feeds, comments, reactions and an integrated Battleship minigame. Built with Gregori Evangelista Jiménez and Ana Z. Santana using ASP.NET Core and Clean Architecture.",
+      es: "Una plataforma social con perfiles, solicitudes de amistad, publicaciones, comentarios, reacciones y un minijuego integrado de Battleship. Desarrollada con Gregori Evangelista Jiménez y Ana Z. Santana usando ASP.NET Core y Clean Architecture."
+    },
+    impact: {
+      en: "The local portfolio preview uses synthetic data and read-only guest access. The updated review build passes eight automated tests and a dependency audit; it is not publicly hosted.",
+      es: "La vista local del portafolio usa datos ficticios y acceso de invitado de solo lectura. La versión de revisión actualizada supera ocho pruebas automatizadas y una auditoría de dependencias; no está alojada públicamente."
+    },
+    role: {
+      en: "My contributions: feature implementation, Battleship game logic, friendship and feed privacy, validation, Docker deployment preparation.",
+      es: "Mis contribuciones: implementación de funciones, lógica de Battleship, privacidad de amistades y publicaciones, validación y preparación del despliegue en Docker."
+    },
+    tags: ["Social Platform", "Clean Architecture", "Identity", "Battleship"],
+    stack: [".NET 10", "C#", "ASP.NET Core MVC", "EF Core", "PostgreSQL", "Docker"],
+    accent: "cyan",
+    github: "https://github.com/Johanvasquezdev/LinkUpPro"
   },
   {
     name: "Real Estate App",
